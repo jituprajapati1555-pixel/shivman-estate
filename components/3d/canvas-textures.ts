@@ -18,7 +18,7 @@ export function makeSignTexture(text = 'SHIVAM ESTATE'): THREE.CanvasTexture {
   ctx.font = 'bold 92px Georgia, serif';
   ctx.textAlign = 'center';
   ctx.textBaseline = 'middle';
-  ctx.letterSpacing = '18px';
+  (ctx as CanvasRenderingContext2D & { letterSpacing: string }).letterSpacing = '18px';
   ctx.fillText(text, canvas.width / 2, canvas.height / 2 + 4);
   const tex = new THREE.CanvasTexture(canvas);
   tex.colorSpace = THREE.SRGBColorSpace;
