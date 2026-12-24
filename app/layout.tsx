@@ -1,5 +1,6 @@
+
 import './globals.css';
-import type { Metadata, Viewport } from 'next';
+import type { Metadata } from 'next';
 import { Playfair_Display, Manrope } from 'next/font/google';
 import Navbar from '@/components/ui/navbar';
 import Footer from '@/components/ui/footer';
@@ -21,12 +22,15 @@ const manrope = Manrope({
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://shivamestate.com'),
+
   title: {
     default: 'Shivam Estate | Luxury Real Estate',
     template: '%s | Shivam Estate',
   },
+
   description:
     'Shivam Estate crafts ultra-luxury residences where luxury meets legacy. Explore our landmark tower, private site visits and 15+ years of trusted expertise.',
+
   keywords: [
     'luxury real estate',
     'Shivam Estate',
@@ -34,6 +38,10 @@ export const metadata: Metadata = {
     'villas',
     'penthouse',
   ],
+
+  themeColor: '#0A0A0B',
+  viewport: 'width=device-width, initial-scale=1',
+
   openGraph: {
     title: 'Shivam Estate | Luxury Real Estate',
     description:
@@ -41,17 +49,12 @@ export const metadata: Metadata = {
     type: 'website',
     siteName: 'Shivam Estate',
   },
+
   twitter: {
     card: 'summary_large_image',
     title: 'Shivam Estate | Luxury Real Estate',
     description: 'Where Luxury Meets Legacy.',
   },
-};
-
-export const viewport: Viewport = {
-  themeColor: '#0A0A0B',
-  width: 'device-width',
-  initialScale: 1,
 };
 
 export default function RootLayout({
